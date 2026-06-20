@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Birthday Bash</title>
+    <meta
+      name="description"
+      content="You're invited — join the birthday celebration!"
+    />
+    <link rel="stylesheet" href="Style.css" />
+  </head>
+  <body>
+    <div id="countdown-cover" class="countdown-cover">
+      <div
+        class="bg-image"
+        style="
+          background-image: url(&quot;https://i.pinimg.com/1200x/65/47/18/654718a7f05e217576400b89e2b3e810.jpg?fit=crop&quot;);
+        "
+      ></div>
+      <div class="countdown-container">
+        <!-- <h1>Till Your Birthday</h1> -->
+        <div class="countdown" id="countdown" data-mode="clock">
+          <div class="count-item">
+            <span id="days">--</span><small>Day</small>
+          </div>
+          <div class="count-item">
+            <span id="hours">--</span><small>Hour</small>
+          </div>
+          <div class="count-item">
+            <span id="minutes">--</span><small>Minute</small>
+          </div>
+          <div class="count-item">
+            <span id="seconds">--</span><small>Second</small>
+          </div>
+        </div>
+        <p class="hint" id="reveal-hint">Click to reveal the page</p>
+      </div>
+    </div>
+
+    <canvas id="fireworks-canvas"></canvas>
+
+    <main id="main-content">
+      <section class="hero">
+        <div class="container">
+          <p class="lead">Happy Birthday Agatha!</p>
+          <p id="hero-text" class="hero-text">Click me for a surprise!</p>
+        </div>
+      </section>
+
+      <section id="notes" class="container paper-note">
+        <!-- Note: content is no longer editable in-browser. Edit this text in the HTML source. -->
+        <div class="paper-sheet" aria-label="Birthday note (edit in code)">
+          <div class="paper-body">
+            <h1 class="paper-title">From Geoffrey P. Pascual Jr.</h1>
+
+            <p>
+              First of all, I'd like to apologize for delivering my message this
+              way since I still have school the following day. But I couldn't
+              let this special day pass without sharing a few words for my dear
+              friend Agatha, or as I like to call her, raTATAouille.
+            </p>
+
+            <p>
+              Tata, I know we haven't known each other for that long. In fact,
+              we only met because of Lindsey, my friend whom I treat as my
+              little sister. Honestly, I don't even know how we became friends.
+              It's like we just randomly spawned into each other's lives and
+              somehow, we were already friends. Even though I study far away, I
+              still manage to find time to visit our old school, TAPS, whenever
+              I can. Every time I do, I'm reminded of how much our friendship
+              and our little trio have grown over the years.
+            </p>
+
+            <p>
+              And now, look at you. You're finally eighteen. You've grown into a
+              fine, gentle, and kind young woman. I welcome you to adulthood,
+              Tata. It's not always easy, but it is definitely a journey worth
+              embracing. Now, let's stop the dilly dallying and proceed to my
+              wishes for you. I only have a few simple but sincere wishes.
+            </p>
+
+            <p>
+              My first wish is for you to become successful in life. I hope you
+              continue pursuing your passion for the medical field and someday
+              achieve all the dreams you've worked so hard for. I truly believe
+              that with your dedication and perseverance, you can accomplish
+              great things.
+            </p>
+
+            <p>
+              My second wish is for you to fulfill your dream of giving your
+              family a better life. I hope that one day, all your sacrifices
+              will bear fruit, and you'll get to live the life you've always
+              dreamed of.
+            </p>
+
+            <p>
+              My third wish is for your friendship with my little sister to
+              remain strong and unbreakable. I hope that many years from now,
+              the two of you will still be together, laughing and reminiscing
+              about the countless adventures you shared from your youth all the
+              way to your old age. And who knows, maybe one day you'll be
+              telling those stories to your children and grandchildren.
+            </p>
+
+            <p>
+              My fourth wish is simple. Don't rush things. Everything comes at
+              the right time, especially love. Pero kung afam na 'yan, go,
+              hatian mo na lang kami ni Lindsey, hahahaha. Kidding aside, focus
+              on your studies first and continue striving for excellence. Great
+              things come to those who are patient.
+            </p>
+
+            <p>
+              And finally, my fifth and last wish is that you never allow
+              pressure and hardships to overwhelm you. Whenever life becomes
+              heavy, always remember that you have people who care about you.
+              You have Lindsey, and you have me. We may not always have the
+              perfect answers, but we'll always be willing to listen, support
+              you, and give advice whenever you need it.
+            </p>
+
+            <p>
+              Before I end my speech, I'd like to clarify something because some
+              people might misunderstand who I am to Tata. Since I'm a guy, some
+              might think that I'm her suitor, but no, I already have someone
+              special in my life. I'm simply her friend, and sometimes even her
+              mentor whenever she needs help. That's all.
+            </p>
+
+            <p>
+              Once again, Agatha, I wish you a happy and blessed 18th birthday.
+              May this new chapter of your life be filled with happiness,
+              success, unforgettable memories, and God's countless blessings.
+            </p>
+            <p>
+              And as for my gift, well, as we say in college... TBA. Hehehe.
+              Sorry for taking up too much of your time with my speech. Once
+              again, happy 18th birthday, Agatha!
+            </p>
+            <p>Once again, happy 18th birthday, Agatha!</p>
+            <p>
+              With love and best wishes,
+              <br />
+              <strong>Geoffrey P. Pascual Jr.</strong>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="notes-copy" class="container paper-note">
+        <!-- Duplicate note section -->
+        <div class="paper-sheet" aria-label="Birthday note duplicate">
+          <div class="paper-body">
+            <h1 class="paper-title">From Lindsey Kriscelle Juan Domingo</h1>
+
+            <p>
+              To Eighteen and Beyond, Happy Birthday, Agatha. Turning 18 is a
+              milestone that symbolizes your strength. In the past two years and
+              seven months, it's been quite a ride with you— full of memories,
+              laughter, and moments that I always cherish. Continue to shine,
+              always n' forever. May your years to come be auspicious, filled
+              with joy, success, love, and wonderful memories.
+            </p>
+
+            <p>
+              With love and best wishes, from your Juan and only Lindsey.
+              <br />
+              <strong>Lindsey Kriscelle Juan Domingo</strong>
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <small>&copy; 2026 — Made By Jakenotcakes</small>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
